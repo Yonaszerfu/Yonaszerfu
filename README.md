@@ -29,12 +29,9 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Total%20Contributions-10-7aa2f7?style=for-the-badge" alt="Total contributions: 47" />
-<img src="https://img.shields.io/badge/Current%20Streak-Nov%203%2C%202025%20%E2%80%93%20Present-bb9af7?style=for-the-badge" alt="Current streak: Nov 3, 2025 to present" />
-<img src="https://img.shields.io/badge/Longest%20Streak-17%20days%20%7C%20May%207%20%E2%80%93%20July%2021-73daca?style=for-the-badge" alt="Longest streak: 17 days, May 7 to July 21" />
+[![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 </div>
-
 <div align="center">
 
 ###  💻Thank you for visiting! 
