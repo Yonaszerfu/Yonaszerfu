@@ -5,7 +5,7 @@
 </div>
 
 ##  🧑🏽‍💻About Me
-<p> Hi, I’m Yonas Zerfu. I’m an IT student at Dire Dawa University and a frontend and backend developer. I enjoy building user-friendly websites and applications, from designing engaging interfaces to developing the systems behind them. I’m always learning and improving my skills to create better digital experiences. </p>
+<p> Hi, I’m Yonas Zerfu. I’m an IT student at Dire Dawa University and a full stack developer. I enjoy building user-friendly websites and applications, from designing engaging interfaces to developing the systems behind them.  </p>
 	
 ##  🔗Let's Connect
 <div align="center">
@@ -20,11 +20,13 @@
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![VS%20Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git%20Bash](https://img.shields.io/badge/Git%20Bash-F05032?style=flat-square&logo=git&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git Bash](https://img.shields.io/badge/Git%20Bash-F05032?style=flat-square&logo=git&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
 ##  ♨️My Stats
