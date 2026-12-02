@@ -1,7 +1,17 @@
 ## 👋 Hi, I'm Yonas Zerfu 
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub+Profile;UI%2FUX+Designer;Graphic+Designer;Web+Developer;Full+Stack+Developer;IT+Supporter&colors=38BDF8,EF4444,F59E0B,22C55E,A855F7,EC4899" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=24&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub+Profile" alt="Welcome to My GitHub Profile" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&pause=1200&color=EF4444&center=true&vCenter=true&width=400&lines=UI%2FUX+Designer" alt="UI/UX Designer" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&pause=1200&color=F59E0B&center=true&vCenter=true&width=400&lines=Graphic+Designer" alt="Graphic Designer" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&pause=1200&color=22C55E&center=true&vCenter=true&width=400&lines=Web+Developer" alt="Web Developer" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&pause=1200&color=A855F7&center=true&vCenter=true&width=400&lines=Full+Stack+Developer" alt="Full Stack Developer" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=20&pause=1200&color=EC4899&center=true&vCenter=true&width=400&lines=IT+Supporter" alt="IT Supporter" />
 </div>
 
 <h2> About Me </h2>
