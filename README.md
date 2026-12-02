@@ -27,11 +27,3 @@
 ![Git%20Bash](https://img.shields.io/badge/Git%20Bash-F05032?style=flat-square&logo=git&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YonasZerfu&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YonasZerfu&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
