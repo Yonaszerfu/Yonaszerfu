@@ -29,6 +29,12 @@
 
 <div align="center">
 
+[![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+</div>
+
+<div align="center">
+
 ###  💻Thank you for visiting! 
 
 ![Profile Views](https://img.shields.io/badge/Profile%20Views-120-0A66C2?style=for-the-badge&logo=github&logoColor=white)
