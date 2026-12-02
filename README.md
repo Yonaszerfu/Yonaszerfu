@@ -27,3 +27,10 @@
 ![Git%20Bash](https://img.shields.io/badge/Git%20Bash-F05032?style=flat-square&logo=git&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
+<div align="center">
+
+###  💻Thank you for visiting! 
+
+![Profile Views](https://img.shields.io/badge/Profile%20Views-120-0A66C2?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
