@@ -1,8 +1,7 @@
-
 ## 👋 Hi, I'm Yonas Zerfu 
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Yonas+Zerfu!;UI%2FUX+Designer;Graphic+Designer;Web+Developer;IT+Support" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=EF4444&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Yonas+Zerfu!;UI%2FUX+Designer;Graphic+Designer;Web+Developer;IT+Support" alt="Typing SVG" />
 </div>
 
 <h2> About Me </h2>
