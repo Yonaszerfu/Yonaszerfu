@@ -1,4 +1,4 @@
-##  🖐🏽Hi, I'm Yonas Zerfu 
+##  🖐🏽Hello, I'm Yonas 
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub+Profile;UI%2FUX+Designer;Graphic+Designer;Web+Developer;Full+Stack+Developer;IT+Supporter&colors=38BDF8" alt="Typing SVG" />
