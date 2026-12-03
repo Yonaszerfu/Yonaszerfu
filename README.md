@@ -20,7 +20,7 @@
 
 ### 🤖Language and Tools
 ---
-
+<br>
 <div>
   <img align="left" alt="Java" width="40" style="padding-right:10px"
        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
@@ -58,10 +58,13 @@
      src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
 	
 </div>
-
+</br>
 ---
 
 ##  ♨️My Stats
+
+---
+
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
