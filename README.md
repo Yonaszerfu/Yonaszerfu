@@ -16,8 +16,6 @@
 
 </div>
 
----
-
 ### 🤖Language and Tools
 
 <br>
@@ -59,7 +57,7 @@
 	
 </div>
 </br>
----
+</div>
 
 ##  ♨️My Stats
 
