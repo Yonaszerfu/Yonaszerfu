@@ -19,7 +19,7 @@
 ---
 
 ### 🤖Language and Tools
----
+
 <br>
 <div>
   <img align="left" alt="Java" width="40" style="padding-right:10px"
@@ -59,11 +59,10 @@
 	
 </div>
 </br>
----
+
 
 ##  ♨️My Stats
 
----
 
 <div align="center">
 
