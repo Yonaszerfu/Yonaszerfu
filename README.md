@@ -26,9 +26,9 @@
   <img align="left" alt="Spring" width="40" style="padding-right:10px"
        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
   <img align="left" alt="TypeScript" width="40" style="padding-right:10px"
-       src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
   <img align="left" alt="Angular" width="40" style="padding-right:10px"
-       src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" />
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" />
   <img align="left" alt="Git" width="40" style="padding-right:10px"
        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
   <img align="left" alt="Linux" width="40" style="padding-right:10px"
@@ -38,7 +38,7 @@
   <img align="left" alt="CSS3" width="40" style="padding-right:10px"
        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
   <img align="left" alt="JavaScript" width="40" style="padding-right:10px"
-       src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
   <img align="left" alt="React" width="40" style="padding-right:10px"
        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
   <img align="left" alt="Node.js" width="40" style="padding-right:10px"
@@ -46,13 +46,16 @@
   <img align="left" alt="Python" width="40" style="padding-right:10px"
        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
   <img align="left" alt="C++" width="40" style="padding-right:10px"
-       src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-line.svg" />
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-line.svg" />
   <img align="left" alt="GitHub" width="40" style="padding-right:10px"
        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-  <img align="left" alt="Gradle" width="40" style="padding-right:10px"
-       src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-plain.svg" />
   <img align="left" alt="Bash" width="40" style="padding-right:10px"
        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
+	<img align="left" alt="MySQL" width="40" style="padding-right:10px"
+     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+<img align="left" alt="Bootstrap" width="40" style="padding-right:10px"
+     src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
+	
 </div>
 
 <br />
