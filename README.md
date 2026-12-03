@@ -7,8 +7,6 @@
 ##  🧑🏽‍💻About Me
 <p> I’m an IT student at Dire Dawa University and a full stack developer. I enjoy building user-friendly websites and applications, from designing engaging interfaces to developing the systems behind them.  </p>
 
-	---
-	
 ##  🔗Let's Connect
 <div align="center">
 
@@ -63,10 +61,7 @@
 
 ---
 
-
 ##  ♨️My Stats
-
----
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
