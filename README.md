@@ -41,7 +41,7 @@
 </div>
 <div align="center">
 
-###  💻Thank you for visiting! 
+###  🔥Thank you for visiting! 
 
 ![Profile Views](https://img.shields.io/badge/Profile%20Views-120-0A66C2?style=for-the-badge&logo=github&logoColor=white)
 
