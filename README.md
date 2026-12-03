@@ -59,8 +59,8 @@
 ##  ♨️Stats
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=gruvbox)
+	
+[![GitHub Streak](https://streak-stats.demolab.com?user=yonaszerfu&theme=tokyonight)](https://git.io/streak-stats)
 
 </div>
 <div align="center">
